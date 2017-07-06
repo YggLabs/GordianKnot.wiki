@@ -26,7 +26,7 @@ With chat format
 `<{prefixEng} {prefixExp} {name}> {message}`
 
 Should result in 
-```
-<[A]Eng1 [D]Exp1 ryantheleach> message career=engineer
-<[D]Eng1 [A]Exp1 ryantheleach> message career=explorer
-```
+
+`<[A]Eng1 [D]Exp1 ryantheleach> message` career=engineer
+
+`<[D]Eng1 [A]Exp1 ryantheleach> message` career=explorer
